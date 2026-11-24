@@ -22,8 +22,7 @@ def render():
         for o in layer[:]:
             o.draw()
 
-
-
+##충돌로직       
 
 def clear():
     for layer in world:

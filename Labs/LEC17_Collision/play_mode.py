@@ -11,8 +11,6 @@ boy = None
 
 
 def handle_events():
-
-
     event_list = get_events()
     for event in event_list:
         if event.type == SDL_QUIT:
@@ -26,7 +24,7 @@ def handle_events():
 
 def init():
     global boy
-
+    
     boy = Boy()
     game_world.add_oject(boy)
 
@@ -50,6 +48,7 @@ def finish():
 
 def update():
     game_world.update()
+
 
 def render():
     clear_canvas()

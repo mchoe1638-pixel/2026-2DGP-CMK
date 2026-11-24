@@ -23,7 +23,7 @@ class Ball:
         self.velocity_y = LAUNCH_SPEED_Y
         self.radius = 10.5 if ball_type == 1 else 20.5
         self.stopped = (direction == 0)  # direction 이 0이면 바닥에 놓인 공
-
+    
     def update(self):
         if self.stopped:
             return

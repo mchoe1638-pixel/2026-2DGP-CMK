@@ -128,6 +128,8 @@ class Boy:
             auto_transitions=False,
         )
 
+    
+
     def on_enter_IDLE(self):
         self.states['IDLE'].enter(self)
 
