@@ -6,6 +6,7 @@ from ground import Ground
 from boy import Boy
 from ball import Ball
 from zombie import Zombie
+from blackboard_view import BlackboardView
 
 
 def handle_events():
@@ -40,6 +41,9 @@ def init():
     for ball in balls:
         game_world.add_collision_pair('boy:ball', None, ball)
         game_world.add_collision_pair('zombie:ball', None, ball)
+
+    # 칠판 : 다른 객체 위에 그려지도록 UI 레이어(2)에 추가
+    game_world.add_oject(BlackboardView(), 2)
 
 
 def pause():
